@@ -64,7 +64,7 @@ The lines 3-20 in this script are the only ones of interest to the user:
 16      lambertian_flag = True
 17      libradunc_flag = True
 18      lut.get_libradunc(path_l1c, path_l2a, latlon, roisize, adjacency_flag, lambertian_flag,
-19                        libradunc_flag)
+19                        libradunc_flag, n_proc)
 20      lut.plot_results()
 ```
 The variable ```samples``` in line 3 must be set to a sufficient number for convergence (1000 is default) whereas the user must define
